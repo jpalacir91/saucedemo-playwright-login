@@ -1,0 +1,14 @@
+{
+  "name": "saucedemo-login-playwright",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Automatización de pruebas de inicio de sesión para SauceDemo usando Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
+  }
+}
